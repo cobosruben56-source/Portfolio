@@ -736,7 +736,7 @@
                     <div class="sidebar-item" data-section="proyectos"><span class="icon">🧪</span> <span data-i18n="nav-projects">Projects</span></div>
                     <div class="sidebar-item" data-section="contacto"><span class="icon">✉️</span> <span data-i18n="nav-contact">Contact</span></div>
                 </div>
-=                <div class="main-content" id="mainContent-portafolio">
+                <div class="main-content" id="mainContent-portafolio">
                     <h1>👋 Hello, I'm Rubén Cobos</h1>
                     <p style="font-size:1rem; margin-bottom:10px;">
                         Cross-platform desktop application developer · .NET experience creator
@@ -858,20 +858,16 @@
                         </ul>
                     `,
                     'section-proyectos': `
-                        <h2>🧪 Conceptual Projects</h2>
+                        <h2>🧪 Projects</h2>
                         <div class="project-item">
-                            <h3>🖌️ AvaloniaCanvas Pro</h3>
-                            <p>Vector graphics editor with layers, drawing tools and SVG export.
-                            Built with <strong>C#, Avalonia UI and SkiaSharp</strong>.</p>
+                            <h3>✈️ Airport Management System</h3>
+                            <p>Airport management system developed in C# with Avalonia UI. Desktop application that simulates the administration of flights, airports and bookings, applying OOP principles.</p>
+                            <p><a href="https://github.com/cobosruben56-source/AirportSystem" target="_blank" style="color:#3584e4;">View on GitHub →</a></p>
                         </div>
                         <div class="project-item">
-                            <h3>📊 DotNetMonitor</h3>
-                            <p>Control panel to monitor .NET applications in real time.
-                            Uses <strong>SignalR</strong> and <strong>Avalonia</strong>.</p>
-                        </div>
-                        <div class="project-item">
-                            <h3>⚡ CSharpPlayground</h3>
-                            <p>Lightweight IDE to run C# scripts on the fly with <strong>Roslyn</strong> and <strong>Avalonia</strong>.</p>
+                            <h3>🌐 My Personal Portfolio</h3>
+                            <p>This very website you are viewing. Built with HTML, CSS and JavaScript to showcase my profile as a .NET developer and my skills with Avalonia UI.</p>
+                            <p><a href="https://github.com/cobosruben56-source/Portfolio" target="_blank" style="color:#3584e4;">View on GitHub →</a></p>
                         </div>
                     `,
                     'section-contacto': `
@@ -942,20 +938,16 @@
                         </ul>
                     `,
                     'section-proyectos': `
-                        <h2>🧪 Proyectos conceptuales</h2>
+                        <h2>🧪 Proyectos</h2>
                         <div class="project-item">
-                            <h3>🖌️ AvaloniaCanvas Pro</h3>
-                            <p>Editor gráfico vectorial con capas, herramientas de dibujo y exportación a SVG.
-                            Construido con <strong>C#, Avalonia UI y SkiaSharp</strong>.</p>
+                            <h3>✈️ Sistema de Gestión Aeroportuaria</h3>
+                            <p>Sistema de gestión aeroportuaria desarrollado en C# con Avalonia UI. Aplicación de escritorio que simula la administración de vuelos, aeropuertos y reservas, aplicando principios de POO.</p>
+                            <p><a href="https://github.com/cobosruben56-source/AirportSystem" target="_blank" style="color:#3584e4;">Ver en GitHub →</a></p>
                         </div>
                         <div class="project-item">
-                            <h3>📊 DotNetMonitor</h3>
-                            <p>Panel de control para monitorizar aplicaciones .NET en tiempo real.
-                            Usa <strong>SignalR</strong> y <strong>Avalonia</strong>.</p>
-                        </div>
-                        <div class="project-item">
-                            <h3>⚡ CSharpPlayground</h3>
-                            <p>IDE ligero para ejecutar scripts de C# sobre la marcha con <strong>Roslyn</strong> y <strong>Avalonia</strong>.</p>
+                            <h3>🌐 Mi Portfolio Personal</h3>
+                            <p>Esta misma web que estás viendo. Creada con HTML, CSS y JavaScript para mostrar mi perfil como desarrollador .NET y mis habilidades con Avalonia UI.</p>
+                            <p><a href="https://github.com/cobosruben56-source/Portfolio" target="_blank" style="color:#3584e4;">Ver en GitHub →</a></p>
                         </div>
                     `,
                     'section-contacto': `
@@ -1000,7 +992,7 @@
                         }
                     }
                 });
-                langToggle.textContent = lang === 'en' ? 'ES' : 'EN';
+                langToggle.textContent = lang.toUpperCase();
                 activitiesLabel.textContent = content[lang]['activities'] || 'Activities';
                 renderSection(currentSection);
                 const welcomeMsg = document.querySelector('#terminalOutput .cmd');
